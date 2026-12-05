@@ -6,9 +6,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>기획서 : 주말 영화 &amp; 간식 보드</title>
+  <title>기획서 : 주말 영화 &amp; 공영자전거 보드</title>
   <style>
-    :root { --deep: #1f3a68; --line: #d4dbe6; --head: #e8eef7; --bg: #f4f6fa; }
+    :root { --deep: #1f3a68; --line: #364866; --head: #e8eef7; --bg: #f4f6fa; }
     * { box-sizing: border-box; }
     body { margin: 0; padding: 20px 28px 40px; background: var(--bg); color: #222; font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 17px; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
     header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; border-bottom: 3px solid var(--deep); padding-bottom: 8px; margin-bottom: 16px; }
@@ -48,7 +48,7 @@
 
   <header>
     <h1>기말 프로젝트 기획서</h1>
-    <p>주말 영화 &amp; 간식 보드 / https://kimss07.github.io/web-final/plan/</p>
+    <p>주말 영화 &amp; 공영자전거 보드 / https://kimss07.github.io/web-final/plan/</p>
   </header>
 
   <div class="grid">
@@ -57,13 +57,13 @@
       <ul>
         <li>이름 : 김성수</li>
         <li>GitHub 아이디 : kimss07</li>
-        <li>사이트 이름 : 주말 영화 &amp; 간식 보드</li>
+        <li>사이트 이름 : 주말 영화 &amp; 공영자전거 보드</li>
       </ul>
     </section>
 
     <section id="s2">
       <h2>2. 누구를 위한 사이트와 영화 사이트 계획</h2>
-      <p><b>한 줄</b> : 같이 영화를 보거나 경기를 챙겨 보는 기숙사·대학 친구들이 상영작과 박스오피스를 빠르게 고를 수 있는 사이트</p>
+      <p><b>한 줄</b> : 같이 영화를 보거나 이동할 때 상영작과 주변 공영자전거 현황을 함께 확인할 수 있는 사이트</p>
       <ul>
         <li>보드 : TMDB 실시간 상영 중 영화 목록, 평점 배지, 검색(Enter 재요청), 정렬, 영화 id 기준 찜 및 찜 모두 지우기</li>
         <li>박스오피스 : KOBIS 일별 박스오피스 순위 10편, 관객 수, TMDB 연도 대조 포스터 매칭</li>
@@ -72,8 +72,8 @@
     </section>
 
     <section id="s3" class="wide">
-      <h2>3. 플러스원 페이지 : 대전 나들이·간식 추천</h2>
-      <p>주말 외출이나 친구들과 모일 때 참고할 수 있는 실데이터 목록을 조회하고 비교하는 플러스원 페이지입니다.</p>
+      <h2>3. 플러스원 페이지 : 전국 공영자전거 실시간 정보</h2>
+      <p>전국 공영자전거 실시간 현황을 조회해 이동이나 나들이 동선을 파악할 수 있는 플러스원 페이지입니다.</p>
       <div class="tbl">
         <table>
           <thead>
@@ -81,11 +81,11 @@
           </thead>
           <tbody>
           <tr>
-            <td>대전 문화관광/나들이 정보 API(예시)</td>
-            <td>공공데이터포털(data.go.kr)</td>
-            <td><code>https://apis.data.go.kr/...?serviceKey=KEY&amp;numOfRows=10&amp;pageNo=1&amp;_type=json</code></td>
-            <td><code>TOUR_KEY</code></td>
-            <td>받음(실제 쓰는 API 주소·키 이름으로 수정)</td>
+            <td>[개발계정]행정안전부 한국지역정보개발원_(전국 통합데이터) 전국 공영자전거 실시간 정보</td>
+            <td>행정안전부 한국지역정보개발원(공공데이터포털)</td>
+            <td><code>KEY</code></td>
+            <td><code>BIKE_KEY</code></td>
+            <td>받음</td>
           </tr>
           </tbody>
         </table>
@@ -96,10 +96,10 @@
       <h2>4. 주소창 호출 결과</h2>
       <figure>
         <div class="shot">
-          <div class="bar">https://api.themoviedb.org/3/movie/now_playing?api_key=KEY&amp;language=ko-KR&amp;region=KR</div>
+          <div class="bar">https://apis.data.go.kr/B551982/pbdo_v2?serviceKey=KEY</div>
           <img src="call.png" alt="주소창 호출 결과">
         </div>
-        <figcaption>call.png : TMDB now_playing 응답 JSON의 results 배열에 상영 중 영화 목록이 반환됨</figcaption>
+        <figcaption>call.png : 전국 공영자전거 실시간 정보 API 호출 시 반환되는 응답 데이터 확인</figcaption>
       </figure>
     </section>
 
@@ -112,7 +112,7 @@
         </figure>
         <figure>
           <img src="sketch-plusone.jpg" alt="플러스원 페이지 스케치">
-          <figcaption>플러스원 페이지 : 조건 입력 후 실시간 데이터를 카드/표 형태로 보여주는 화면</figcaption>
+          <figcaption>플러스원 페이지 : 공영자전거 실시간 정보를 목록·카드 형태로 보여주는 화면</figcaption>
         </figure>
       </div>
     </section>
@@ -121,8 +121,8 @@
       <h2>6. 퍼뜨릴 계획과 받고 싶은 페이지</h2>
       <ul>
         <li>누구에게 : 대학 동기·친구들과 프로젝트 PR을 주고받는 동료 학생들</li>
-        <li>왜 쓸모 : 영화를 고르고 주변 나들이·간식 정보까지 한 곳에서 이어서 볼 수 있음</li>
-        <li>받고 싶은 페이지 : 평점/장르/간식·맛집 추천 등 취향에 맞는 영화나 모임 코스를 고를 수 있는 페이지</li>
+        <li>왜 쓸모 : 영화 관람 전후 이동이나 근처 나들이에서 공영자전거 현황을 함께 볼 수 있음</li>
+        <li>받고 싶은 페이지 : 취향에 맞는 영화 추천이나 주변 맛집·문화·이동 정보를 모아볼 수 있는 페이지</li>
       </ul>
     </section>
 
@@ -130,8 +130,8 @@
       <h2>7. 13~15주차 일정과 위험, 대안</h2>
       <ul>
         <li>일정 : 13주차 스타터 배치·키 설정·실시간 보드 및 박스오피스 포스터 매칭 / 14주차 플러스원 실데이터 연동·PR 교환 및 2차 점검 / 15주차 벨로그 정리, 개인 발표 및 최종 마감</li>
-        <li>API 응답 지연·호출 제한 또는 포스터 누락 ⇒ 로딩·오류·빈 결과 상태 문구 처리 및 포스터 미매칭 시 대체 표지 유지</li>
-        <li>협업(PR) 일정 변동이나 일부 외부 API 응답 형식 차이 ⇒ 키는 keys.js에서만 관리하고 대안 데이터·파싱 조건을 점검해 마감 전 반영</li>
+        <li>공공데이터포털 키 반영 지연이나 필수 파라미터 차이 ⇒ 발급 직후 반영 대기 및 명세 기준 오퍼레이션·파라미터 확인 후 상태 문구(로딩·오류·빈 결과) 처리</li>
+        <li>협업(PR) 일정 변동이나 CORS·응답 형식 차이 ⇒ 콘솔 호출 테스트 및 대안 데이터 점검으로 마감 전 반영</li>
       </ul>
     </section>
   </div>
