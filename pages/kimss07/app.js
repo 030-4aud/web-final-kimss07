@@ -69,7 +69,7 @@ async function loadPlusOne() {
     const url = "https://apis.data.go.kr/B551982/pbdo_v2?serviceKey=" + key;
 
     // 2. 불러오기: const data = await fetchJSON(url);  (XML만 주는 API는 fetchXML(url, "item"))
-    const data = await fetchJSON(url);
+    const data = await fetchXML(url);
 
     // 3. 응답 경로 찾기: console.log(data)로 펼쳐 보며 화면에 쓸 값의 경로를 찾습니다(예: data.response.body.items.item).
     console.log(data);
